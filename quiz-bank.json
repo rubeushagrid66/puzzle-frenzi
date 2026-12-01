@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "targetPerSlot": 3,
   "note": "Quiz bank for Puzzle Frenzi. Only levels whose video is POSTED on @enzilektual may gain new questions; new questions must cite the final approved video script. The game falls back to the inline question when a slot is empty.",
   "levels": {
@@ -2140,6 +2140,17 @@
           ],
           "answer": "Nggak ngasih panas kabur",
           "source": "Jadi termos nggak bikin panas, dia cuma nggak ngasih panas itu kabur."
+        },
+        {
+          "q": "Panas kabur lewat berapa jalan?",
+          "options": [
+            "Tiga jalan",
+            "Satu jalan",
+            "Lima jalan",
+            "Sepuluh jalan"
+          ],
+          "answer": "Tiga jalan",
+          "source": "Panas kabur lewat tiga jalan, kayak tiga pintu keluar."
         }
       ],
       "mc": [
@@ -2164,6 +2175,17 @@
           ],
           "answer": "Karena ruang hampa itu kosong",
           "source": "Hantaran butuh benda buat merambat, tapi ruang hampa itu kosong, jadi panas nggak bisa lewat."
+        },
+        {
+          "q": "Teh di gelas dingin dalam berapa lama, sementara di termos tetap panas berjam-jam?",
+          "options": [
+            "1 jam",
+            "1 menit",
+            "1 hari",
+            "1 minggu"
+          ],
+          "answer": "1 jam",
+          "source": "Teh di gelas dingin dalam 1 jam, di termos tetap panas berjam jam."
         }
       ],
       "free": [
@@ -2176,6 +2198,11 @@
           "q": "Di ruang hampa nggak ada apa, makanya panas nggak bisa naik?",
           "keyword": "udara",
           "source": "Udara nggak ada, jadi panas nggak bisa naik."
+        },
+        {
+          "q": "Panas kabur lewat tiga jalan, kayak tiga apa?",
+          "keyword": "pintu",
+          "source": "Panas kabur lewat tiga jalan, kayak tiga pintu keluar."
         }
       ]
     },
@@ -2196,6 +2223,17 @@
           ],
           "answer": "Gas dan udara kebakar sempurna",
           "source": "Jadi kompor gas itu cuma gas dan udara yang kebakar sempurna sampai biru."
+        },
+        {
+          "q": "Kalau api kompor gas warnanya kuning, itu tandanya apa?",
+          "options": [
+            "Gasnya nggak kebakar sempurna",
+            "Gasnya habis",
+            "Kompornya rusak",
+            "Tungkunya kotor"
+          ],
+          "answer": "Gasnya nggak kebakar sempurna",
+          "source": "Kalau apinya kuning, itu tandanya gasnya nggak kebakar sempurna, makanya api biru selalu yang paling aman."
         }
       ],
       "mc": [
@@ -2209,6 +2247,17 @@
           ],
           "answer": "Percikan kecil",
           "source": "Terus percikan kecil nyalain campurannya, dan apinya langsung biru."
+        },
+        {
+          "q": "Sekali putar knop, apa yang langsung terjadi di kompor gas?",
+          "options": [
+            "Api biru langsung menyala di bawah panci",
+            "Gasnya keluar tanpa api",
+            "Kompornya mati",
+            "Airnya langsung dingin"
+          ],
+          "answer": "Api biru langsung menyala di bawah panci",
+          "source": "Sekali putar knop, api biru langsung menyala di bawah panci, air cepat mendidih."
         }
       ],
       "free": [
@@ -2216,6 +2265,11 @@
           "q": "Api biru kompor gas panasnya hampir berapa derajat?",
           "keyword": "1.980",
           "source": "Api biru kompor gas panasnya hampir 1.980 derajat, hampir dua puluh kali air mendidih."
+        },
+        {
+          "q": "Kalau cium bau gas, jangan nyalain apa?",
+          "keyword": "kompor",
+          "source": "kalau cium bau gas, jangan nyalain kompor, bilang orang dewasa."
         }
       ]
     }
