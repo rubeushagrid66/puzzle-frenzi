@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "targetPerSlot": 3,
   "note": "Quiz bank for Puzzle Frenzi. Only levels whose video is POSTED on @enzilektual may gain new questions; new questions must cite the final approved video script. The game falls back to the inline question when a slot is empty.",
   "levels": {
@@ -2234,6 +2234,17 @@
           ],
           "answer": "Gasnya nggak kebakar sempurna",
           "source": "Kalau apinya kuning, itu tandanya gasnya nggak kebakar sempurna, makanya api biru selalu yang paling aman."
+        },
+        {
+          "q": "Api biru di kompor gas menyala tanpa apa?",
+          "options": [
+            "Korek dan listrik",
+            "Gas dan udara",
+            "Tungku dan knop",
+            "Panci dan air"
+          ],
+          "answer": "Korek dan listrik",
+          "source": "Tapi api ini nggak pakai korek dan nggak pakai listrik."
         }
       ],
       "mc": [
@@ -2258,6 +2269,17 @@
           ],
           "answer": "Api biru langsung menyala di bawah panci",
           "source": "Sekali putar knop, api biru langsung menyala di bawah panci, air cepat mendidih."
+        },
+        {
+          "q": "Gas di tungku bercampur dengan apa sampai rata?",
+          "options": [
+            "Udara",
+            "Air",
+            "Minyak",
+            "Api"
+          ],
+          "answer": "Udara",
+          "source": "Begitu knop diputar, gas dari tabung ngalir ke tungku dan bercampur udara, kayak sirup yang diaduk sampai rata."
         }
       ],
       "free": [
@@ -2270,6 +2292,51 @@
           "q": "Kalau cium bau gas, jangan nyalain apa?",
           "keyword": "kompor",
           "source": "kalau cium bau gas, jangan nyalain kompor, bilang orang dewasa."
+        },
+        {
+          "q": "Api biru kompor gas panasnya hampir berapa kali air mendidih?",
+          "keyword": "dua puluh",
+          "source": "Api biru kompor gas panasnya hampir 1.980 derajat, hampir dua puluh kali air mendidih."
+        }
+      ]
+    },
+    "26": {
+      "alat": "Mesin Kopi",
+      "video": "https://www.instagram.com/enzilektual/reel/DgZ8BEpKj4s/",
+      "posted": true,
+      "reel": "https://www.instagram.com/enzilektual/reel/DgZ8BEpKj4s/",
+      "sourceScript": "~/workspace/video/scripts/2026-11-27/script-mesin-kopi.md",
+      "end": [
+        {
+          "q": "Pompa mesin kopi mendorong air dengan tekanan berapa?",
+          "options": [
+            "9 bar",
+            "1 bar",
+            "5 bar",
+            "20 bar"
+          ],
+          "answer": "9 bar",
+          "source": "Pompa mesin kopi mendorong air dengan tekanan 9 bar, sembilan kali tekanan udara di sekitar kita."
+        }
+      ],
+      "mc": [
+        {
+          "q": "Dorongan pompa bikin apa di atas kopi?",
+          "options": [
+            "Busa keemasan",
+            "Es batu",
+            "Air dingin",
+            "Gula"
+          ],
+          "answer": "Busa keemasan",
+          "source": "Dorongan itu yang bikin busa keemasan di atas kopinya, tanpa dorongan itu kopinya cuma air kopi biasa."
+        }
+      ],
+      "free": [
+        {
+          "q": "Sekali pencet tombol, kopi bubuk berubah jadi apa?",
+          "keyword": "espresso",
+          "source": "Sekali pencet tombol, kopi bubuk berubah jadi espresso panas yang berbusa, harum banget."
         }
       ]
     }
